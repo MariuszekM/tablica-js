@@ -1,0 +1,60 @@
+
+name: Zaproponuj nową funkcję
+description: Podziel się pomysłem na rozwój Tablicy JS
+title: "[POMYSŁ] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dziękujemy za chęć rozwijania Tablicy JS!
+        Chcemy tworzyć narzędzie odpowiadające na rzeczywiste potrzeby użytkowników.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Jakiego problemu dotyczy Twój pomysł?
+      description: Czego brakuje Ci podczas przygotowywania materiałów edukacyjnych?
+      placeholder: Opisz swoją potrzebę...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Jaką funkcję proponujesz?
+      description: Opisz, jak mogłaby działać.
+      placeholder: Chciałbym, aby Tablica JS umożliwiała...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Komu najbardziej przyda się ta funkcja?
+      options:
+        - Nauczycielom
+        - Uczniom i studentom
+        - Korepetytorom
+        - Twórcom materiałów edukacyjnych
+        - Wszystkim użytkownikom
+        - Innej grupie
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Przykłady zastosowania
+      description: Możesz opisać konkretną sytuację, w której użyjesz tej funkcji.
+      placeholder: Przydałoby mi się to na przykład podczas...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Dodatkowe uwagi
+      description: Inne pomysły, szkice lub przykłady.
+    validations:
+      required: false
