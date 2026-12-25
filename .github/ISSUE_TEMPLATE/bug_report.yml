@@ -1,0 +1,62 @@
+
+name: Zgłoś błąd
+description: Zgłoś problem z działaniem Tablicy JS
+title: "[BŁĄD] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dziękujemy za pomoc w ulepszaniu Tablicy JS!
+        Opisz problem możliwie dokładnie.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Na czym polega problem?
+      description: Opisz, co nie działa.
+      placeholder: Opisz napotkany problem...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Jak odtworzyć problem?
+      description: Wypisz kolejne czynności prowadzące do błędu.
+      placeholder: |
+        1. Otwieram tablicę...
+        2. Wybieram narzędzie...
+        3. Problem pojawia się...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Jak powinno działać?
+      placeholder: Opisz oczekiwane działanie.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: W jakiej przeglądarce występuje problem?
+      options:
+        - Google Chrome
+        - Mozilla Firefox
+        - Microsoft Edge
+        - Safari
+        - Inna
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Dodatkowe informacje
+      description: Możesz dodać zrzut ekranu lub inne szczegóły.
+      placeholder: Dodatkowe informacje...
+    validations:
+      required: false
